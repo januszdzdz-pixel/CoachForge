@@ -1,0 +1,91 @@
+{
+  "id": "/",
+  "name": "CoachForge — Pro Football OS",
+  "short_name": "CoachForge",
+  "description": "CoachForge — profesjonalny system zarządzania rocznikami, kadrą, treningami, meczami i rozwojem zawodników.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "pl",
+  "categories": [
+    "sports",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Na Murawie (1-kciuk)",
+      "short_name": "Na Murawie",
+      "description": "Szybki tryb boiskowy: Obecność, Stoper Live, Głos, SFG",
+      "url": "/?tab=field",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Mecz LIVE",
+      "short_name": "Mecz LIVE",
+      "description": "Match Intelligence LIVE pod 1 kciuk",
+      "url": "/?tab=matchIntel",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Frekwencja",
+      "short_name": "Frekwencja",
+      "description": "Lista obecności i treningi grupy",
+      "url": "/?tab=attendance",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Studio Taktyczne",
+      "short_name": "Taktyka",
+      "description": "Tablica taktyczna, animacje i Kamera Arena",
+      "url": "/?tab=tactics",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
